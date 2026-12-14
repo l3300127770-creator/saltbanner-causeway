@@ -1,8 +1,8 @@
 # Saltbanner Causeway
 
-![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/l3300127770-creator/saltbanner-causeway/rank.svg)
-![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/l3300127770-creator/saltbanner-causeway/reward.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/l3300127770-creator/saltbanner-causeway/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/l3300127770-creator/saltbanner-causeway/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A turn-based tactics game set on a tidal marsh. Five bannerfolk hold two
 narrow causeway bridges against Captain Vex's raiders, who come to strip the
@@ -49,4 +49,4 @@ the marsh.
 ## Bounty
 
 Entered in the make.fun bounty:
-https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
+[make.fun bounty page](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
