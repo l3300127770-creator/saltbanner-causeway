@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltbanner Causeway — Turn-Based Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="title">SALTBANNER CAUSEWAY</div>
+      <div id="objective">Objective: defeat Captain Vex's raiders and hold the causeway</div>
+    </div>
+    <div id="orderwrap">
+      <div id="orderlabel">TURN ORDER · fastest first</div>
+      <div id="orderbar"></div>
+    </div>
+    <div id="roundbox">
+      <div id="phase">Your turn</div>
+      <div id="round">Round 1</div>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="boardwrap">
+      <canvas id="board" width="768" height="576"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="overlay">
+        <div id="overlaycard">
+          <h1>Saltbanner Causeway</h1>
+          <p class="tag">Five bannerfolk. Seven raiders. Two narrow bridges over black tidal water.</p>
+          <p class="how">Click a blue unit to see its move (blue) and attack range (red).
+          Hover an enemy for the exact hit chance before you commit.
+          Forest and ruins give cover, hills extend archers, marsh slows and exposes.
+          Pip's <b>Mark</b> makes every ally hit harder — combine abilities, hold the bridges.</p>
+          <p class="keys">Mouse or Arrows + Enter · Tab next unit · Q ability · Space end turn · Esc cancel</p>
+          <button id="startbtn">Take the causeway</button>
+        </div>
+      </div>
+      <div id="endoverlay" class="hidden">
+        <div id="endcard">
+          <h1 id="endtitle">Victory</h1>
+          <p id="endsub"></p>
+          <div id="endstats"></div>
+          <button id="againbtn">Play again</button>
+          <button id="nextbtn" class="hidden">Next map: The Sunken Toll</button>
+        </div>
+      </div>
+    </section>
+
+    <aside id="side">
+      <div id="unitcard"></div>
+      <div id="preview" class="hidden"></div>
+      <div id="actions">
+        <button id="abilitybtn">Ability (Q)</button>
+        <button id="waitbtn">Wait (W)</button>
+        <button id="endbtn">End Turn ⏎ Space</button>
+      </div>
+      <div id="legend">
+        <div class="legtitle">TERRAIN</div>
+        <div><span class="sw forest"></span>Reedwood — cover −20% to be hit, cost 2</div>
+        <div><span class="sw hill"></span>Hill — +1 range &amp; +10% hit, cost 2</div>
+        <div><span class="sw ruin"></span>Ruin — cover, +2 defence</div>
+        <div><span class="sw marsh"></span>Marsh — cost 3, exposed (+10% to be hit)</div>
+        <div><span class="sw water"></span>Tidal channel — impassable</div>
+        <div><span class="sw bridge"></span>Bridge — the only crossing</div>
+      </div>
+      <div id="logwrap">
+        <div class="legtitle">BATTLE LOG</div>
+        <ul id="log"></ul>
+      </div>
+      <div id="sysrow">
+        <button id="restartbtn">Restart</button>
+        <button id="mutebtn">Sound: on</button>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
